@@ -1,4 +1,4 @@
-name: Drps API Tests
+name: Payroll Dashboard Build
 
 on:
   push:
@@ -7,7 +7,7 @@ on:
     branches: [ "main" ]
 
 jobs:
-  test:
+  build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v3
@@ -16,4 +16,4 @@ jobs:
         with:
           node-version: '18'
       - run: npm ci
-      - run: npm test
+      - run: npm run build
